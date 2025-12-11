@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+
+.dark-mode {
+  background-color: #1b1b1b;
+  color: white;
+}
+
+.dark-mode .left-column,
+.dark-mode .right-column,
+.dark-mode .navbar,
+.dark-mode .footer {
+  background-color: #333 !important;
+  color: white !important;
+}
+
+.navbar {
+  background-color: #d9d9d9;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.navbar a {
+  text-decoration: none;
+  padding: 10px 15px;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #555;
+}
+
+
+#main-content {
+  display: flex;
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+
+.left-column,
+.right-column {
+  width: 50%;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 6px;
+  box-sizing: border-box;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.profile-img {
+  width: 130px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #e6e6e6;
+}
+
+.name-title {
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+.job-title {
+  color: #555;
+  font-style: italic;
+}
+
+
+.contact-section a {
+  color: #333;
+}
+
+
+.skills-box {
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #e6e6e6;
+}
+
+.skills-box ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+
+.message-form input[type="text"],
+.message-form input[type="email"],
+.message-form textarea {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.message-form input[type="submit"] {
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #d9d9d9;
+}
+
+.message-form input[type="submit"]:hover {
+  background-color: #bfbfbf;
+}
+
+
+.footer {
+  text-align: center;
+  background-color: #d9d9d9;
+  padding: 15px;
+  margin-top: 20px;
+}
